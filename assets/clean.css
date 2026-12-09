@@ -489,7 +489,8 @@ html{scroll-behavior:smooth} body{color:var(--ink);background:#fcf9f6;-webkit-fo
 /* Preview: real course sample and a compact statement of what is included. */
 #root .hero-flow .curso-demo {width:100%;max-width:520px;margin:0 auto 9px;text-align:center;}
 #root .curso-demo .curso-demo-player {position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#4c1b21;box-shadow:0 14px 25px #321b1b1f;}
-#root .curso-demo iframe {display:block;width:100%;height:100%;border:0;}
+#root .curso-demo wistia-player {display:block;width:100%;height:100%;border:0;}
+#root .curso-demo wistia-player:not(:defined) {background: center / cover no-repeat url("https://fast.wistia.com/embed/medias/rl87ri9ag5/swatch");}
 #root .curso-demo figcaption {color:#604a43;font-size:.76rem;line-height:1.35;margin-top:7px;}
 #root .hero-flow .curso-hero-includes {background:#f8eadc;border:1px solid #ebcfb4;color:#521c27;border-radius:10px;margin:9px auto 9px;padding:8px 10px;width:fit-content;max-width:100%;font-weight:800;font-size:clamp(.8rem,2.8vw,.97rem);line-height:1.35;}
 #root .hero-flow .hero-flow-copy h1 {text-wrap:balance;}
